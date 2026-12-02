@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NoahHayesX Studio — one-page websites in English and native Egyptian Arabic</title>
+<meta name="description" content="One-page websites for small businesses, portfolios and shops: English and Arabic written by a native Egyptian Arabic speaker, fixed price quoted first, live in days. Also captions, translation, short-form video and data entry.">
+<link rel="icon" href="3-favicon-256.png">
+<link rel="apple-touch-icon" href="5-apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NoahHayesX Studio — one-page websites, English and Arabic">
+<meta property="og:description" content="Fixed price quoted first. English and Arabic versions written by one person, a native Egyptian Arabic speaker. Live in days.">
+<meta property="og:image" content="https://noah-hayes-dev.github.io/7-og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0A0C10; --ink-2:#22252B; --paper:#FBFAF8; --cream:#F2EFE6; --line:#E2DED3;
+  --mute:#5C6068; --mute-2:#83878F;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --maxw:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 26px}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:600;margin:0 0 18px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.01em;margin:0}
+h1{font-size:clamp(34px,5.2vw,58px);line-height:1.06}
+h2{font-size:clamp(26px,3.4vw,38px);line-height:1.15}
+h3{font-size:21px;line-height:1.3}
+p{margin:0 0 16px}
+.lead{font-size:clamp(17px,1.6vw,19.5px);color:var(--ink-2);max-width:60ch}
+.mute{color:var(--mute)}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(251,250,248,.86);backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;height:72px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:600;letter-spacing:-.01em;font-size:16.5px}
+.brand img{width:30px;height:30px;border-radius:7px}
+.navlinks{display:flex;align-items:center;gap:26px}
+.navlinks a{color:var(--mute);text-decoration:none;font-size:14.5px}
+.navlinks a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:8px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--ink);transition:background .15s,color .15s,transform .15s}
+.btn.primary{background:var(--ink);color:var(--cream)}
+.btn.primary:hover{background:var(--ink-2)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--cream)}
+.btn.sm{padding:10px 16px;font-size:14px}
+
+/* hero */
+.hero{padding:74px 0 62px;display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center;border-bottom:1px solid var(--line)}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 22px}
+.trustline{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13.5px;color:var(--mute);margin:0}
+.trustline span{display:inline-flex;align-items:center;gap:7px}
+.trustline span:before{content:"";width:5px;height:5px;border-radius:50%;background:var(--ink);opacity:.45;display:inline-block}
+.marktile{background:var(--ink);border-radius:18px;padding:34px;display:flex;align-items:center;justify-content:center;aspect-ratio:1/1;box-shadow:0 26px 60px rgba(10,12,16,.18)}
+.marktile img{width:78%}
+.arb{font-family:"Segoe UI",Tahoma,Arial,sans-serif;direction:rtl;unicode-bidi:isolate}
+
+/* sections */
+section{padding:70px 0;border-bottom:1px solid var(--line)}
+section.alt{background:var(--cream)}
+.section-head{max-width:64ch;margin-bottom:38px}
+.section-head .lead{margin-bottom:0}
+
+/* feature panel */
+.feature{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:start}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:30px}
+section.alt .panel{background:var(--paper)}
+.checklist{list-style:none;margin:0;padding:0}
+.checklist li{position:relative;padding:0 0 14px 26px;color:var(--ink-2);font-size:15.5px}
+.checklist li:last-child{padding-bottom:0}
+.checklist li:before{content:"";position:absolute;left:0;top:9px;width:12px;height:12px;border:1.5px solid var(--ink);border-radius:3px}
+.checklist li:after{content:"";position:absolute;left:3px;top:12px;width:5px;height:2px;border-left:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);transform:rotate(-45deg)}
+.price{font-family:var(--serif);font-size:30px;line-height:1;margin:0 0 6px}
+.price small{font-family:var(--sans);font-size:13.5px;color:var(--mute);font-weight:500;letter-spacing:0}
+.price-row{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:22px;padding-top:22px}
+.panel .btn{margin-top:20px;width:100%}
+
+/* work */
+.work{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.workcard{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--paper);text-decoration:none;display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s}
+.workcard:hover{transform:translateY(-3px);box-shadow:0 20px 40px rgba(10,12,16,.09)}
+.workcard .shot{aspect-ratio:16/10;background:var(--ink);display:flex;align-items:center;justify-content:center;padding:26px}
+.workcard .shot img{width:52%}
+.workcard .shot.plain{background:var(--cream)}
+.workcard .meta{padding:20px 22px;border-top:1px solid var(--line)}
+.workcard .meta strong{display:block;font-size:16px;margin-bottom:4px}
+.workcard .meta span{font-size:14px;color:var(--mute)}
+
+/* services grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:24px}
+.card h3{font-size:19px;margin-bottom:8px}
+.card p{font-size:15px;color:var(--mute);margin:0 0 16px}
+.card .from{font-weight:600;font-size:14.5px}
+.card .from span{color:var(--mute);font-weight:400}
+
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:20px;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;border-top:2px solid var(--ink);padding-top:16px}
+.steps li:before{content:"0" counter(s);display:block;font-family:var(--serif);font-size:14px;letter-spacing:.08em;color:var(--mute);margin-bottom:8px}
+.steps h3{font-size:18px;margin-bottom:6px}
+.steps p{font-size:14.5px;color:var(--mute);margin:0}
+
+/* terms */
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 40px}
+.terms div{padding:20px 0;border-top:1px solid var(--line)}
+.terms dt{font-weight:600;font-size:15px;margin-bottom:4px}
+.terms dd{margin:0;font-size:14.5px;color:var(--mute)}
+
+/* pay */
+.pay{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.pay .card{display:flex;flex-direction:column}
+.pay .card .btn{margin-top:auto;align-self:flex-start}
+.tag{display:inline-block;align-self:flex-start;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:4px 10px;margin-bottom:14px}
+.notice{border-left:2px solid var(--ink);padding-left:16px;color:var(--mute);font-size:14.5px;margin:22px 0 0;max-width:70ch}
+
+/* contact */
+.contactbox{background:var(--ink);color:var(--cream);border-radius:20px;padding:52px 40px;text-align:center}
+.contactbox h2{color:var(--cream)}
+.contactbox p{color:#B9B7B0}
+.contactbox a.mail{color:var(--cream);font-family:var(--serif);font-size:clamp(22px,3.4vw,34px);text-decoration:none;border-bottom:1px solid rgba(242,239,230,.4);padding-bottom:4px;word-break:break-word}
+.contactbox a.mail:hover{border-color:var(--cream)}
+.socials{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin-top:26px;font-size:14.5px}
+.socials a{color:#B9B7B0;text-decoration:none;border-bottom:1px solid transparent}
+.socials a:hover{color:var(--cream);border-color:rgba(242,239,230,.4)}
+footer{padding:34px 0 46px;font-size:13.5px;color:var(--mute)}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+@media(max-width:860px){
+  .hero{grid-template-columns:1fr;gap:34px;padding:48px 0 44px}
+  .marktile{max-width:240px;order:-1;padding:26px}
+  .feature,.work,.pay{grid-template-columns:1fr}
+  .navlinks{display:none}
+  section{padding:54px 0}
+  .contactbox{padding:40px 22px}
+}
+</style>
+</head>
+<body>
+
+<header><div class="wrap nav">
+  <a class="brand" href="#top"><img src="3-favicon-256.png" alt="NoahHayesX Studio mark"><span>NoahHayesX Studio</span></a>
+  <nav class="navlinks">
+    <a href="#websites">Websites</a>
+    <a href="#work">Work</a>
+    <a href="#services">Other services</a>
+    <a href="#process">Process</a>
+    <a href="#payment">Payment</a>
+    <a class="btn primary sm" href="#contact">Get a quote</a>
+  </nav>
+</div></header>
+
+<main id="top">
+
+<div class="wrap hero">
+  <div>
+    <p class="eyebrow">Alexandria, Egypt · <span class="arb">مواقع بالعربي والإنجليزي</span></p>
+    <h1>A one-page website that sounds native in English and Arabic.</h1>
+    <p class="lead" style="margin-top:22px">I build it, you approve it, it goes live. One person does the design, the English and the Arabic, so the Arabic reads like a person wrote it, not like a translation. Fixed price in writing before anything starts.</p>
+    <div class="actions">
+      <a class="btn primary" href="#contact">Get a fixed quote</a>
+      <a class="btn ghost" href="#websites">What's included</a>
+    </div>
+    <p class="trustline"><span>Fixed quote first</span><span>Two rounds of changes</span><span>AI-assisted, checked line by line</span></p>
+  </div>
+  <div class="marktile"><img src="4-mark-cream.png" alt="NoahHayesX Studio mark: three shapes forming a triangle"></div>
+</div>
+
+<section id="websites"><div class="wrap">
+  <div class="section-head">
+    <p class="eyebrow">The main service</p>
+    <h2>One-page websites, live in days</h2>
+    <p class="lead" style="margin-top:16px">For a small shop, a service business, a portfolio, or a link-in-bio that needs to look serious. One page, fast on a phone, in English and Arabic.</p>
+  </div>
+  <div class="feature">
+    <div class="panel">
+      <h3 style="margin-bottom:16px">What you get</h3>
+      <ul class="checklist">
+        <li>One page, written and laid out for you (up to six sections)</li>
+        <li>English and Arabic versions, the Arabic written by me, not machine-translated</li>
+        <li>Mobile-first layout that loads fast, including on slow connections</li>
+        <li>Contact button (email or WhatsApp) and your social links</li>
+        <li>Page title, description and preview image for search and sharing</li>
+        <li>Deployed and live on free hosting, with the files handed over to you</li>
+        <li>Two rounds of changes after you see the first version</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <p class="eyebrow" style="margin-bottom:12px">Starting price</p>
+      <p class="price">From $120</p>
+      <p class="mute" style="font-size:14.5px">One page, both languages, live and handed over.</p>
+      <p class="mute" style="font-size:14.5px">A bigger site, or a shop with many products: from $300.</p>
+      <div class="price-row">
+        <p class="mute" style="font-size:14px;margin:0">Starting prices, not final ones. You get the exact number in writing before work starts, and I hold to it.</p>
+      </div>
+      <a class="btn primary" href="#contact">Ask for a quote</a>
+    </div>
+  </div>
+</div></section>
+
+<section id="work" class="alt"><div class="wrap">
+  <div class="section-head">
+    <p class="eyebrow">Proof</p>
+    <h2>Live now</h2>
+    <p class="lead" style="margin-top:16px">This page is one of them. Both were built, checked and shipped by me. No client logos yet: I would rather show you the real thing than a testimonial I cannot back up.</p>
+  </div>
+  <div class="work">
+    <a class="workcard" href="https://noah-hayes-dev.github.io/">
+      <div class="shot"><img src="4-mark-cream.png" alt=""></div>
+      <div class="meta"><strong>noah-hayes-dev.github.io</strong><span>The page you are on. One page, English and Arabic, hand-built.</span></div>
+    </a>
+    <a class="workcard" href="https://github.com/noah-hayes-dev/earth-ai-website">
+      <div class="shot plain"><img src="6-mark-ink.png" alt=""></div>
+      <div class="meta"><strong>earth-ai-website</strong><span>An educational site about Earth and AI. Source on GitHub.</span></div>
+    </a>
+  </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <div class="section-head">
+    <p class="eyebrow">Also available</p>
+    <h2>Everything else I do</h2>
+    <p class="lead" style="margin-top:16px">Arabic is my first language, Egyptian Arabic is what I speak at home, and I work in English every day.</p>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <h3>Captions and subtitles</h3>
+      <p>Timed captions for short video, in native Egyptian Arabic, Modern Standard Arabic or English. Other Arabic dialects on request.</p>
+      <p class="from">From $1 <span>/ minute</span></p>
+    </div>
+    <div class="card">
+      <h3>Arabic ↔ English translation</h3>
+      <p>Captions, scripts, product copy and short documents. Meaning and tone kept, not word-for-word.</p>
+      <p class="from">From $0.03 <span>/ word</span></p>
+    </div>
+    <div class="card">
+      <h3>Short-form video editing</h3>
+      <p>Cuts, pacing, captions and sound clean-up for vertical video up to 60 seconds. You send the footage.</p>
+      <p class="from">From $10 <span>/ video</span></p>
+    </div>
+    <div class="card">
+      <h3>Data entry and research</h3>
+      <p>Clean spreadsheets, document formatting, moving data between systems, and research with the sources listed.</p>
+      <p class="from">From $3 <span>/ hour</span></p>
+    </div>
+    <div class="card">
+      <h3>Psychology and perception scripts</h3>
+      <p>Posts, threads and short-video scripts about perception and behaviour, with claims checked against real sources. This is the subject of my own channel.</p>
+      <p class="from">From $15 <span>/ script</span></p>
+    </div>
+    <div class="card">
+      <h3>Monthly Arabic content pack</h3>
+      <p>Five product descriptions, ten short videos with Arabic captions and twenty captions a month, delivered in weekly batches.</p>
+      <p class="from">From $120 <span>/ month</span></p>
+    </div>
+  </div>
+  <p class="notice">If a job needs something I cannot do well, I say so before you pay, instead of taking it.</p>
+</div></section>
+
+<section id="process" class="alt"><div class="wrap">
+  <div class="section-head">
+    <p class="eyebrow">Process</p>
+    <h2>Four steps, nothing hidden</h2>
+  </div>
+  <ol class="steps">
+    <li><h3>Send the brief</h3><p>What the business does, what the page needs to say, any logo or photos you have, and your deadline.</p></li>
+    <li><h3>Fixed quote</h3><p>Price, what is included and the delivery date, in writing. Nothing starts before you say yes.</p></li>
+    <li><h3>Build and review</h3><p>First version in a few days on a live preview link. You ask for changes, and the first round is included.</p></li>
+    <li><h3>Live and paid</h3><p>Half to start, half when you approve. Then the page goes live and the files are yours.</p></li>
+  </ol>
+</div></section>
+
+<section id="terms"><div class="wrap">
+  <div class="section-head">
+    <p class="eyebrow">Terms</p>
+    <h2>How I work</h2>
+    <p class="lead" style="margin-top:16px">Short, and the same for everyone.</p>
+  </div>
+  <dl class="terms" style="margin:0">
+    <div><dt>Turnaround</dt><dd>Most one-page sites: three to five working days after I have your content. If a date slips, you hear it from me the day I know, not the day it is due.</dd></div>
+    <div><dt>Revisions</dt><dd>Two rounds of changes included. More after that is $20 an hour, agreed before I start.</dd></div>
+    <div><dt>Payment</dt><dd>Half to start, half when you approve the finished page. PayPal, card through PayPal, or Fiverr and Upwork if you want the platform to hold the money.</dd></div>
+    <div><dt>AI disclosure</dt><dd>I build with AI tools and check every line, link and layout myself before it reaches you. I will tell you when a job needs a specialist I am not.</dd></div>
+    <div><dt>Honesty</dt><dd>No invented clients, reviews, numbers or results. If I have not done something before, I will say that in the quote.</dd></div>
+    <div><dt>Languages</dt><dd>Arabic is my first language: Egyptian Arabic native, Modern Standard Arabic, and English. Other Arabic dialects on request.</dd></div>
+  </dl>
+</div></section>
+
+<section id="payment" class="alt"><div class="wrap">
+  <div class="section-head">
+    <p class="eyebrow">Payment</p>
+    <h2>How you pay</h2>
+    <p class="lead" style="margin-top:16px">Two real options, and a plain list of what I cannot offer.</p>
+  </div>
+  <div class="pay">
+    <div class="card">
+      <span class="tag">PayPal or card</span>
+      <h3>Pay by card or PayPal</h3>
+      <p>Checkout runs through my store, powered by PayPal: pay with your PayPal balance or with a debit or credit card. The $60 deposit is half of the $120 starting price, and the rest is due when you approve the finished page.</p>
+      <p class="mute" style="font-size:14px">Prefer an invoice? Email me and I will send a PayPal invoice for the agreed amount instead.</p>
+      <a class="btn primary" href="https://payhip.com/b/zQXAD" rel="noopener">Pay the $60 deposit</a>
+    </div>
+    <div class="card">
+      <span class="tag">Platform escrow</span>
+      <h3>Fiverr or Upwork</h3>
+      <p>If you would rather the money sat with the platform until you approve the work, order there. The platform holds the payment and takes its own fee.</p>
+      <p class="mute" style="font-size:14px">Best for a first job with someone new to you.</p>
+      <a class="btn ghost" href="https://www.fiverr.com/noahhayesx" rel="noopener">Fiverr</a>
+    </div>
+  </div>
+  <p class="notice"><strong>What I cannot do:</strong> take card details directly on this page, or offer Stripe. There is no card form here and I never ask for card numbers by email or chat. If someone does, it is not me.</p>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="contactbox">
+    <h2>Tell me what you need</h2>
+    <p style="max-width:52ch;margin:14px auto 26px">One email with the business, the deadline and anything you already have. You get a fixed quote back, usually the same day.</p>
+    <a class="mail" href="mailto:noahhayesx@gmail.com?subject=Quote%20request">noahhayesx@gmail.com</a>
+    <div class="socials">
+      <a href="https://github.com/noah-hayes-dev" rel="noopener">GitHub</a>
+      <a href="https://www.youtube.com/@noahhayesx" rel="noopener">YouTube</a>
+      <a href="https://x.com/NoahHayesX" rel="noopener">X</a>
+      <a href="https://www.fiverr.com/noahhayesx" rel="noopener">Fiverr</a>
+    </div>
+  </div>
+</div></section>
+
+</main>
+
+<footer><div class="wrap foot">
+  <span>© 2026 NoahHayesX Studio · Alexandria, Egypt</span>
+  <span class="mute">Built by Noah Hayes. Prices are starting points and are confirmed in writing before work starts.</span>
+</div></footer>
+
+</body>
+</html>
