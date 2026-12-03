@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work - Noah Hayes</title>
+<meta name="description" content="Public work by Noah Hayes: timed Arabic and English captions, a sourced documentary, and small open-source tools. Every item here can be opened and checked.">
+<style>
+:root{--ink:#111;--muted:#5b5b5b;--line:#e5e2dc;--bg:#fbfaf7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+main{max-width:720px;margin:0 auto;padding:56px 22px 72px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.15;margin:0 0 14px;letter-spacing:-.02em}
+.lede{color:var(--muted);margin:0 0 34px}
+h2{font-size:15px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:34px 0 12px;font-weight:600}
+.card{border:1px solid var(--line);border-radius:14px;padding:20px;background:#fff;margin:0 0 14px}
+.card h3{margin:0 0 6px;font-size:19px}
+.card p{margin:0 0 10px}
+.card p:last-child{margin:0}
+ul{margin:0;padding-left:20px}
+li{margin:0 0 10px}
+a{color:#111}
+.meta{color:var(--muted);font-size:14px}
+footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:18px;margin-top:38px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Work</h1>
+  <p class="lede">Public things I have made. Each one opens, plays or runs, so it can be checked rather than taken on trust. I am new to this and I work with AI tools; where a tool did part of the work, the page or the repo says so.</p>
+
+  <h2>Captions</h2>
+  <div class="card">
+    <h3>Arabic and English captions, timed to the audio</h3>
+    <p>A 60-second demo with two caption tracks I wrote myself, English and Arabic, timed to the voice rather than estimated. Egyptian Arabic, Modern Standard Arabic and English. Delivered as SRT/VTT or burned in.</p>
+    <p class="meta"><a href="/captions/">Watch the demo and see the price</a></p>
+  </div>
+
+  <h2>Documentary</h2>
+  <div class="card">
+    <h3>The Record: Three Keepers Vanished From a Lighthouse</h3>
+    <p>16 minutes on the Flannan Isles keepers of 1900, rebuilt from the primary record: the station slate, the tender captain's telegram, the keeper's letter, the superintendent's report of January 1901. The famous log entry that everyone quotes is not in any archive, and the film shows where it came from.</p>
+    <p>Every factual claim in the film sits in a ledger with the document it came from, and the film states what the record does not settle.</p>
+    <p class="meta"><a href="https://www.youtube.com/watch?v=sh33YWXihwg">Watch it on YouTube</a></p>
+  </div>
+
+  <h2>Tools</h2>
+  <p class="lede">Small, dependency-free utilities, all public and all runnable offline.</p>
+  <ul>
+    <li><a href="https://github.com/noah-hayes-dev/whatsapp-chat-analyzer">whatsapp-chat-analyzer</a> - per-sender stats, activity over time, top words, emoji and links, with an offline HTML report.</li>
+    <li><a href="https://github.com/noah-hayes-dev/md-link-doctor">md-link-doctor</a> - finds broken relative links and heading anchors in Markdown, usable in CI.</li>
+    <li><a href="https://github.com/noah-hayes-dev/csv-peek</a> - column profile for any CSV: types, empty cells, min/max/mean/median, top values.</li>
+    <li><a href="https://github.com/noah-hayes-dev/cron-explain">cron-explain</a> - a cron expression in plain English, with its next run times.</li>
+    <li><a href="https://github.com/noah-hayes-dev/librivox-dl">librivox-dl</a> - search and download public-domain audiobooks from the LibriVox API.</li>
+    <li><a href="https://github.com/noah-hayes-dev/agent-memory-starter">agent-memory-starter</a> - a reference for LLM agent memory: append-only store, recall, and a propose-test-apply guardrail.</li>
+  </ul>
+
+  <footer>
+    Noah Hayes, Alexandria, Egypt. <a href="mailto:noahhayesx@gmail.com">noahhayesx@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>
