@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NoahHayesX Studio — مواقع من صفحة واحدة بالعربية والإنجليزية</title>
+<meta name="description" content="مواقع من صفحة واحدة للمشروعات الصغيرة: نسخة إنجليزية ونسخة عربية أكتبهما بنفسي، لا ترجمة آلية. سعر ثابت مكتوب قبل البدء، والتسليم في أيام. وأيضًا ترجمة، ترجمة مصاحبة، إدخال بيانات، مونتاج فيديو قصير، وباقة محتوى عربي شهري.">
+<link rel="icon" href="../3-favicon-256.png">
+<link rel="apple-touch-icon" href="../5-apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NoahHayesX Studio — مواقع من صفحة واحدة بالعربية والإنجليزية">
+<meta property="og:description" content="سعر ثابت قبل البدء. نسخة إنجليزية وأخرى عربية أكتبهما بنفسي، والعربية لغتي الأم. جاهز في أيام.">
+<meta property="og:image" content="https://noah-hayes-dev.github.io/7-og.png">
+<link rel="alternate" hreflang="en" href="https://noah-hayes-dev.github.io/">
+<link rel="alternate" hreflang="ar" href="https://noah-hayes-dev.github.io/ar/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0A0C10; --ink-2:#22252B; --paper:#FBFAF8; --cream:#F2EFE6; --line:#E2DED3;
+  --mute:#5C6068;
+  --serif:"Newsreader",Georgia,serif;
+  --ar:"IBM Plex Sans Arabic","Segoe UI",Tahoma,"Noto Naskh Arabic",system-ui,sans-serif;
+  --maxw:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 var(--ar);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 26px}
+.eyebrow{font-size:12.5px;color:var(--mute);font-weight:600;margin:0 0 16px}
+h1,h2,h3{font-family:var(--ar);font-weight:600;margin:0;line-height:1.35}
+h1{font-size:clamp(30px,4.6vw,50px)}
+h2{font-size:clamp(24px,3.2vw,34px)}
+h3{font-size:20px}
+p{margin:0 0 16px}
+.lead{font-size:clamp(17px,1.7vw,19px);color:var(--ink-2);max-width:64ch}
+.mute{color:var(--mute)}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(251,250,248,.94);backdrop-filter:blur(8px);z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:15.5px}
+.brand span{white-space:nowrap}
+.brand img{width:28px;height:28px;border-radius:7px}
+.navlinks{display:flex;align-items:center;gap:20px;font-size:14.5px}
+.navlinks a{color:var(--mute);text-decoration:none}
+.navlinks a:hover{color:var(--ink)}
+.btn{white-space:nowrap;display:inline-block;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15px;border:1px solid transparent}
+.btn.primary{background:var(--ink);color:#fff}
+.btn.ghost{border-color:var(--line);color:var(--ink);background:#fff}
+.btn.sm{padding:9px 14px;font-size:14px}
+.hero{padding-top:56px;padding-bottom:44px;display:grid;grid-template-columns:1.35fr .65fr;gap:48px;align-items:center}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.moneyblock{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:26px 0 18px;max-width:660px}
+.money{display:flex;flex-direction:column;gap:2px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fff;text-decoration:none;color:var(--ink)}
+.money:hover{border-color:var(--ink)}
+.money .mlabel{font-size:11.5px;color:var(--mute);font-weight:600}
+.money strong{font-size:15.5px}
+.money em{font-style:normal;font-size:13px;color:var(--mute)}
+.trustline{display:flex;gap:16px;flex-wrap:wrap;font-size:13.5px;color:var(--mute);margin-top:18px}
+.marktile{background:var(--ink);border-radius:18px;padding:34px;display:flex;align-items:center;justify-content:center;aspect-ratio:1/1;box-shadow:0 26px 60px rgba(10,12,16,.18)}
+.marktile img{width:78%}
+section{padding:52px 0;border-top:1px solid var(--line)}
+section.alt{background:var(--cream)}
+.section-head{margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.grid.three{grid-template-columns:repeat(3,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{margin-bottom:8px}
+.price{font-weight:600;margin-top:10px;font-size:15px}
+.price span{color:var(--mute);font-weight:400}
+ol.steps{margin:0;padding-inline-start:22px}
+ol.steps li{margin-bottom:12px}
+ul.plain{margin:0;padding-inline-start:20px}
+ul.plain li{margin-bottom:10px}
+.notice{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:15px;color:var(--ink-2)}
+.contactbox{background:var(--ink);color:#fff;border-radius:18px;padding:34px}
+.contactbox h2{color:#fff}
+.contactbox p{color:#D9D7D0}
+.contactbox a.mail{color:#fff;font-weight:600}
+.contactbox .social{display:flex;gap:16px;flex-wrap:wrap;margin-top:18px;font-size:14px}
+.contactbox .social a{color:#D9D7D0;text-decoration:none;border-bottom:1px solid #4A4E56}
+footer{padding:34px 0 46px;font-size:13.5px;color:var(--mute);border-top:1px solid var(--line)}
+footer p{margin:0 0 6px}
+@media(max-width:820px){
+  .hero{grid-template-columns:1fr;gap:26px;padding-top:30px;padding-bottom:30px}
+  .marktile{display:none}
+  .grid,.grid.three{grid-template-columns:1fr}
+  .moneyblock{display:flex;gap:8px 18px;flex-wrap:wrap;margin:16px 0 12px;max-width:none}
+  .money{border:0;background:none;padding:0;flex-direction:row;align-items:baseline;gap:6px}
+  .money .mlabel{font-size:11px}
+  .money strong{font-size:14px;text-decoration:underline;text-underline-offset:3px}
+  .money em{display:none}
+  .navlinks{gap:12px}
+  .navlinks a{display:none}
+  .navlinks a[hreflang="en"]{display:inline-block;font-size:14px}
+  .navlinks a.btn{display:inline-block;padding:9px 13px;font-size:13.5px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#top"><img src="../3-favicon-256.png" alt="علامة NoahHayesX Studio"><span>NoahHayesX Studio</span></a>
+  <nav class="navlinks">
+    <a href="/" hreflang="en" lang="en" dir="ltr">English</a>
+    <a href="#included">ما تحصل عليه</a>
+    <a href="#services">خدمات أخرى</a>
+    <a href="#process">طريقة العمل</a>
+    <a href="#payment">الدفع</a>
+    <a class="btn primary sm" href="#contact">اطلب سعرًا</a>
+  </nav>
+</div></header>
+
+<main id="top">
+
+<div class="wrap hero">
+  <div>
+    <p class="eyebrow">الإسكندرية، مصر · مواقع بالعربي والإنجليزي</p>
+    <h1>موقع من صفحة واحدة يبدو أصليًا بالإنجليزية وبالعربية.</h1>
+    <p class="lead" style="margin-top:20px">أنا أبنيه، وأنت توافق عليه، ثم يُنشر. شخص واحد يكتب التصميم والإنجليزية والعربية، فالعربية تُقرأ كأن إنسانًا كتبها، لا كأنها ترجمة. والسعر ثابت ومكتوب قبل أن يبدأ أي شيء.</p>
+
+    <div class="moneyblock">
+      <a class="money" href="https://payhip.com/NoahHayesX" rel="noopener">
+        <span class="mlabel">المتجر</span>
+        <strong>ادفع أو اشترِ دليلًا</strong>
+        <em>بطاقة أو PayPal</em>
+      </a>
+      <a class="money" href="https://contra.com/noah_hayes_duh262ls" rel="noopener">
+        <span class="mlabel">Contra</span>
+        <strong>استأجرني من هناك</strong>
+        <em>الدفع عبر Contra</em>
+      </a>
+      <a class="money" href="mailto:noahhayesx@gmail.com">
+        <span class="mlabel">البريد</span>
+        <strong>اطلب سعرًا</strong>
+        <em>رد خلال 24 ساعة</em>
+      </a>
+    </div>
+
+    <div class="actions">
+      <a class="btn primary" href="#contact">اطلب سعرًا ثابتًا</a>
+      <a class="btn ghost" href="#included">ما تحصل عليه</a>
+    </div>
+    <p class="trustline"><span>سعر ثابت من البداية</span><span>جولتان من التعديلات</span><span>بمساعدة أدوات الذكاء الاصطناعي، ومراجعة سطرًا سطرًا</span></p>
+  </div>
+  <div class="marktile"><img src="../4-mark-cream.png" alt="علامة NoahHayesX Studio"></div>
+</div>
+
+<section id="included"><div class="wrap">
+  <div class="section-head">
+    <p class="eyebrow">الخدمة الأساسية</p>
+    <h2>مواقع من صفحة واحدة، جاهزة في أيام</h2>
+    <p class="lead" style="margin-top:14px">لمتجر صغير، أو صاحب خدمة، أو معرض أعمال، أو صفحة روابط تريد أن تبدو جادة. صفحة واحدة، سريعة على الهاتف، بالإنجليزية والعربية.</p>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <h3>ما الذي تحصل عليه</h3>
+      <ul class="plain">
+        <li>صفحة واحدة مكتوبة ومرتبة لتناسب عملك (حتى ستة أقسام)</li>
+        <li>نسختان، إنجليزية وعربية، والعربية أكتبها بنفسي لا ترجمة آلية</li>
+        <li>تصميم يبدأ من الهاتف ويُحمَّل بسرعة، حتى على اتصال بطيء</li>
+        <li>زر تواصل (بريد أو واتساب) وروابط حساباتك</li>
+        <li>عنوان الصفحة ووصفها وصورة معاينة للبحث والمشاركة</li>
+        <li>نشر على استضافة مجانية، وتُسلَّم إليك الملفات</li>
+        <li>جولتان من التعديلات بعد أن ترى النسخة الأولى</li>
+        <li>إفصاح واضح عن استخدام أدوات الذكاء الاصطناعي، مكتوب على الصفحة</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>سعر البداية</h3>
+      <p style="font-size:28px;font-weight:600;margin:6px 0 10px">من 120 دولارًا</p>
+      <p>صفحة واحدة بالنسختين، تُنشر وتُسلَّم إليك.</p>
+      <p>موقع أكبر، أو متجر بمنتجات كثيرة: <strong>من 300 دولار</strong>.</p>
+      <p class="mute">هذه أسعار بداية لا أسعار نهائية. تحصل على الرقم الدقيق مكتوبًا قبل أن يبدأ العمل، وألتزم به.</p>
+      <a class="btn primary" href="#contact">اطلب سعرًا</a>
+    </div>
+  </div>
+</div></section>
+
+<section id="proof"><div class="wrap">
+  <div class="section-head">
+    <p class="eyebrow">معروض الآن</p>
+    <h2>هذه الصفحة أول عمل</h2>
+    <p class="lead" style="margin-top:14px">أنا الذي بناها وراجعها ونشرها. لا توجد شعارات عملاء هنا بعد، لأني جديد في هذا، وأفضّل أن أُريك الشيء الحقيقي على أن أُريك شهادة لا أستطيع إثباتها.</p>
+  </div>
+  <div class="card">
+    <h3>noah-hayes-dev.github.io</h3>
+    <p>الصفحة التي تقرأها. صفحة واحدة، بالإنجليزية والعربية، مبنية باليد، ومنشورة على GitHub Pages.</p>
+    <p class="mute">المثال التالي هنا سيكون صفحة لعميل، بإذنه.</p>
+  </div>
+</div></section>
+
+<section id="services" class="alt"><div class="wrap">
+  <div class="section-head">
+    <p class="eyebrow">متاح أيضًا</p>
+    <h2>كل ما أفعله غير ذلك</h2>
+    <p class="lead" style="margin-top:14px">العربية لغتي الأم، والعامية المصرية هي ما أتكلمه في البيت، وأعمل بالإنجليزية كل يوم.</p>
+  </div>
+  <div class="grid three">
+    <div class="card">
+      <h3>ترجمة مصاحبة وترجمة نصية</h3>
+      <p>ترجمة موقوتة للفيديو القصير، بالعامية المصرية أو بالفصحى أو بالإنجليزية. اللهجات العربية الأخرى عند الطلب.</p>
+      <p class="price">من 1 دولار <span>/ للدقيقة</span></p>
+    </div>
+    <div class="card">
+      <h3>ترجمة عربية ↔ إنجليزية</h3>
+      <p>ترجمة مصاحبة، وسكربتات، ونصوص منتجات، ومستندات قصيرة. المعنى والنبرة محفوظان، لا ترجمة كلمة بكلمة.</p>
+      <p class="price">من 0.03 دولار <span>/ للكلمة</span></p>
+    </div>
+    <div class="card">
+      <h3>مونتاج فيديو قصير</h3>
+      <p>قص وإيقاع وترجمة وتنظيف للصوت، لفيديو رأسي حتى 60 ثانية. أنت ترسل المادة.</p>
+      <p class="price">من 10 دولارات <span>/ للفيديو</span></p>
+    </div>
+    <div class="card">
+      <h3>إدخال بيانات وبحث</h3>
+      <p>جداول نظيفة، وتنسيق مستندات، ونقل بيانات بين الأنظمة، وبحث منظم بمصادره مذكورة.</p>
+      <p class="price">من 3 دولارات <span>/ للساعة</span></p>
+    </div>
+    <div class="card">
+      <h3>سكربتات نفسية وإدراكية</h3>
+      <p>منشورات وسلاسل وسكربتات فيديو قصير عن الإدراك والسلوك، مع التحقق من كل ادعاء مقابل مصادره، ودون تقديمه أقوى من الدليل. هذا موضوع قناتي.</p>
+      <p class="price">من 15 دولارًا <span>/ للسكربت</span></p>
+    </div>
+    <div class="card">
+      <h3>باقة محتوى عربي شهرية</h3>
+      <p>خمسة أوصاف منتجات أو خدمات بالعربية (حتى 80 كلمة لكل وصف)، وعشرة فيديوهات قصيرة حتى 60 ثانية بترجمة عربية وتحرير خفيف (أنت ترسل المادة)، وعشرون تعليقًا للسوشيال ميديا بالعربية، مع الهاشتاجات إن أردت. تُسلَّم على دفعات أسبوعية.</p>
+      <p class="price">من 120 دولارًا <span>/ للشهر</span></p>
+    </div>
+  </div>
+  <p class="notice" style="margin-top:18px">إذا كان العمل يحتاج شيئًا لا أستطيعه بجودة جيدة، أقول ذلك قبل أن تدفع، لا بعده.</p>
+</div></section>
+
+<section id="process"><div class="wrap">
+  <div class="section-head">
+    <p class="eyebrow">طريقة العمل</p>
+    <h2>أربع خطوات، لا شيء مخفي</h2>
+  </div>
+  <ol class="steps">
+    <li><strong>أرسل الطلب.</strong> ما الذي يفعله عملك، وما الذي تحتاج الصفحة أن تقوله، وأي شعار أو صور عندك، والموعد النهائي.</li>
+    <li><strong>سعر ثابت.</strong> السعر، وما يشمله، وتاريخ التسليم، مكتوبة. لا شيء يبدأ قبل أن توافق.</li>
+    <li><strong>البناء والمراجعة.</strong> النسخة الأولى في أيام على رابط معاينة حيّ. تطلب التعديلات، والجولة الأولى مشمولة.</li>
+    <li><strong>النشر والدفع.</strong> النصف عند البدء، والنصف عند الموافقة. ثم تُنشر الصفحة والملفات تصبح ملكك.</li>
+  </ol>
+</div></section>
+
+<section id="terms" class="alt"><div class="wrap">
+  <div class="section-head">
+    <p class="eyebrow">الشروط</p>
+    <h2>كيف أعمل</h2>
+    <p class="lead" style="margin-top:14px">قصيرة، وهي نفسها للجميع.</p>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <h3>مدة التسليم</h3>
+      <p>معظم المواقع من صفحة واحدة: من ثلاثة إلى خمسة أيام عمل بعد أن أستلم المحتوى. وإن تأخر موعد، تعرف مني في اليوم الذي أعرفه فيه، لا في يوم التسليم.</p>
+    </div>
+    <div class="card">
+      <h3>التعديلات</h3>
+      <p>جولتان من التعديلات مشمولتان. ما بعدهما بـ 20 دولارًا للساعة، متفقًا عليه قبل أن أبدأ.</p>
+    </div>
+    <div class="card">
+      <h3>الدفع</h3>
+      <p>النصف عند البدء، والنصف عند الموافقة على الصفحة النهائية. PayPal، أو بطاقة عبر PayPal، أو Contra إذا أردت أن تحتفظ المنصة بالمال حتى الموافقة.</p>
+    </div>
+    <div class="card">
+      <h3>الإفصاح عن الذكاء الاصطناعي</h3>
+      <p>أبني بأدوات الذكاء الاصطناعي، وأراجع كل سطر ورابط وتفصيل في التصميم بنفسي قبل أن يصل إليك. وسأقول لك إن كان العمل يحتاج مختصًا لست أنا.</p>
+    </div>
+    <div class="card">
+      <h3>الصدق</h3>
+      <p>لا عملاء ولا تقييمات ولا أرقام ولا نتائج مختلقة. وإن لم أكن قد فعلت شيئًا من قبل، أقول ذلك في العرض.</p>
+    </div>
+    <div class="card">
+      <h3>اللغات</h3>
+      <p>العربية لغتي الأم: العامية المصرية والفصحى، والإنجليزية. اللهجات العربية الأخرى عند الطلب.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="payment"><div class="wrap">
+  <div class="section-head">
+    <p class="eyebrow">الدفع</p>
+    <h2>كيف تدفع</h2>
+    <p class="lead" style="margin-top:14px">خياران حقيقيان، وقائمة صريحة بما لا أستطيعه.</p>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <h3>PayPal أو بطاقة</h3>
+      <p>الدفع يمر عبر متجري، ويعمل بـ PayPal: تدفع من رصيد PayPal أو ببطاقة خصم أو ائتمان. العربون 60 دولارًا، وهو نصف سعر البداية 120 دولارًا، والباقي عند الموافقة على الصفحة النهائية.</p>
+      <p>تفضّل فاتورة؟ راسلني وأرسل لك فاتورة PayPal بالمبلغ المتفق عليه.</p>
+      <a class="btn primary" href="https://payhip.com/b/zQXAD" rel="noopener">ادفع العربون (60 دولارًا)</a>
+    </div>
+    <div class="card">
+      <h3>عبر منصة تحتفظ بالمال</h3>
+      <p>إذا أردت أن يبقى المال لدى المنصة حتى توافق على العمل، اطلبني من هناك. المنصة تحتفظ بالدفع وتأخذ عمولتها.</p>
+      <p>أفضل خيار لأول عمل مع شخص جديد عليك.</p>
+      <a class="btn ghost" href="https://contra.com/noah_hayes_duh262ls" rel="noopener">صفحتي على Contra</a>
+    </div>
+  </div>
+  <p class="notice" style="margin-top:18px"><strong>ما لا أستطيعه:</strong> أخذ بيانات البطاقة على هذه الصفحة مباشرة، أو استخدام Stripe. لا يوجد نموذج بطاقة هنا، ولا أطلب رقم بطاقة عبر البريد أو المحادثات أبدًا. إن طلبه منك أحد باسمي، فهو ليس أنا.</p>
+</div></section>
+
+<section id="contact" class="alt"><div class="wrap">
+  <div class="contactbox">
+    <h2>قل لي ما تحتاجه</h2>
+    <p style="margin-top:12px">رسالة واحدة فيها العمل والموعد وأي شيء عندك بالفعل. ترجع إليك بسعر ثابت، وعادة في نفس اليوم.</p>
+    <p><a class="mail" href="mailto:noahhayesx@gmail.com">noahhayesx@gmail.com</a></p>
+    <div class="social">
+      <a href="https://github.com/noah-hayes-dev" rel="noopener">GitHub</a>
+      <a href="https://www.youtube.com/@noahhayesx" rel="noopener">YouTube</a>
+      <a href="https://x.com/NoahHayesX" rel="noopener">X</a>
+    </div>
+  </div>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <p>© 2026 NoahHayesX Studio · الإسكندرية، مصر</p>
+  <p>بُني بواسطة Noah Hayes. الأسعار نقاط بداية، وتُثبَّت كتابةً قبل أن يبدأ العمل.</p>
+</div></footer>
+</body>
+</html>

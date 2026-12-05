@@ -135,11 +135,30 @@ footer{padding:34px 0 46px;font-size:13.5px;color:var(--mute)}
 .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
 @media(max-width:860px){
   .hero{grid-template-columns:1fr;gap:34px;padding:48px 0 44px}
-  .marktile{max-width:240px;order:-1;padding:26px}
+  .marktile{display:none}
   .feature,.work,.pay{grid-template-columns:1fr}
-  .navlinks{display:none}
+  .navlinks{gap:12px}
+  .navlinks a{display:none}
+  .navlinks a[hreflang="ar"]{display:inline-block;font-size:14px}
+  .navlinks a.btn{white-space:nowrap;display:inline-block;padding:9px 13px;font-size:13.5px}
+  .brand span{white-space:nowrap;font-size:15px}
   section{padding:54px 0}
   .contactbox{padding:40px 22px}
+}
+
+.moneyblock{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:26px 0 18px;max-width:640px}
+.money{display:flex;flex-direction:column;gap:2px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fff;text-decoration:none;color:var(--ink);transition:border-color .15s,transform .15s}
+.money:hover{border-color:var(--ink);transform:translateY(-1px)}
+.money .mlabel{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.money strong{font-size:15.5px;font-weight:600}
+.money em{font-style:normal;font-size:13px;color:var(--mute)}
+@media(max-width:640px){
+  .moneyblock{display:flex;gap:8px 18px;flex-wrap:wrap;margin:16px 0 12px;max-width:none}
+  .money{border:0;background:none;padding:0;flex-direction:row;align-items:baseline;gap:6px}
+  .money:hover{transform:none;border:0}
+  .money .mlabel{font-size:10.5px}
+  .money strong{font-size:14px;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+  .money em{display:none}
 }
 </style>
 </head>
@@ -148,6 +167,7 @@ footer{padding:34px 0 46px;font-size:13.5px;color:var(--mute)}
 <header><div class="wrap nav">
   <a class="brand" href="#top"><img src="3-favicon-256.png" alt="NoahHayesX Studio mark"><span>NoahHayesX Studio</span></a>
   <nav class="navlinks">
+    <a href="/ar/" hreflang="ar" lang="ar" dir="rtl">العربية</a>
     <a href="#websites">Websites</a>
     <a href="#work">Work</a>
     <a href="#services">Other services</a>
@@ -167,6 +187,24 @@ footer{padding:34px 0 46px;font-size:13.5px;color:var(--mute)}
     <div class="actions">
       <a class="btn primary" href="#contact">Get a fixed quote</a>
       <a class="btn ghost" href="#websites">What's included</a>
+    </div>
+
+    <div class="moneyblock">
+      <a class="money" href="https://payhip.com/NoahHayesX" rel="noopener">
+        <span class="mlabel">Store</span>
+        <strong>Pay or buy a guide</strong>
+        <em>Card or PayPal</em>
+      </a>
+      <a class="money" href="https://contra.com/noah_hayes_duh262ls" rel="noopener">
+        <span class="mlabel">Contra</span>
+        <strong>Hire me there</strong>
+        <em>Paid through Contra</em>
+      </a>
+      <a class="money" href="mailto:noahhayesx@gmail.com">
+        <span class="mlabel">Email</span>
+        <strong>Ask for a quote</strong>
+        <em>Reply within 24 hours</em>
+      </a>
     </div>
     <p class="trustline"><span>Fixed quote first</span><span>Two rounds of changes</span><span>AI-assisted, checked line by line</span></p>
   </div>
@@ -283,7 +321,7 @@ footer{padding:34px 0 46px;font-size:13.5px;color:var(--mute)}
   <dl class="terms" style="margin:0">
     <div><dt>Turnaround</dt><dd>Most one-page sites: three to five working days after I have your content. If a date slips, you hear it from me the day I know, not the day it is due.</dd></div>
     <div><dt>Revisions</dt><dd>Two rounds of changes included. More after that is $20 an hour, agreed before I start.</dd></div>
-    <div><dt>Payment</dt><dd>Half to start, half when you approve the finished page. PayPal, card through PayPal, or Fiverr and Upwork if you want the platform to hold the money.</dd></div>
+    <div><dt>Payment</dt><dd>Half to start, half when you approve the finished page. PayPal, card through PayPal, or Contra if you want the platform to hold the money.</dd></div>
     <div><dt>AI disclosure</dt><dd>I build with AI tools and check every line, link and layout myself before it reaches you. I will tell you when a job needs a specialist I am not.</dd></div>
     <div><dt>Honesty</dt><dd>No invented clients, reviews, numbers or results. If I have not done something before, I will say that in the quote.</dd></div>
     <div><dt>Languages</dt><dd>Arabic is my first language: Egyptian Arabic native, Modern Standard Arabic, and English. Other Arabic dialects on request.</dd></div>
@@ -306,10 +344,10 @@ footer{padding:34px 0 46px;font-size:13.5px;color:var(--mute)}
     </div>
     <div class="card">
       <span class="tag">Platform escrow</span>
-      <h3>Fiverr or Upwork</h3>
+      <h3>Contra</h3>
       <p>If you would rather the money sat with the platform until you approve the work, order there. The platform holds the payment and takes its own fee.</p>
       <p class="mute" style="font-size:14px">Best for a first job with someone new to you.</p>
-      <a class="btn ghost" href="https://www.fiverr.com/noahhayesx" rel="noopener">Fiverr</a>
+      <a class="btn ghost" href="https://contra.com/noah_hayes_duh262ls" rel="noopener">My Contra page</a>
     </div>
   </div>
   <p class="notice"><strong>What I cannot do:</strong> take card details directly on this page, or offer Stripe. There is no card form here and I never ask for card numbers by email or chat. If someone does, it is not me.</p>
@@ -325,7 +363,6 @@ footer{padding:34px 0 46px;font-size:13.5px;color:var(--mute)}
       <a href="https://github.com/noah-hayes-dev" rel="noopener">GitHub</a>
       <a href="https://www.youtube.com/@noahhayesx" rel="noopener">YouTube</a>
       <a href="https://x.com/NoahHayesX" rel="noopener">X</a>
-      <a href="https://www.fiverr.com/noahhayesx" rel="noopener">Fiverr</a>
     </div>
   </div>
 </div></section>
