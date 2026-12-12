@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EON - a personal agent with a permission gate</title>
+<meta name="description" content="EON is a personal agent that runs on one laptop. This page describes what it does, what it refuses, and lets you try its permission gate in your browser.">
+<style>
+  :root{
+    --bg:#0b0d10; --panel:#14181d; --line:#242a31; --text:#e8ecf1; --muted:#9aa4b0;
+    --ok:#3ddc97; --no:#ff6b6b; --warn:#f5c451; --accent:#7cc6ff;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--text)}
+  body{font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding:0 20px}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 0 80px}
+  h1{font-size:40px;line-height:1.1;margin:0 0 12px;letter-spacing:-0.02em}
+  h2{font-size:20px;margin:44px 0 12px;letter-spacing:-0.01em}
+  p{margin:0 0 14px;color:#cfd6de}
+  .lede{font-size:19px;color:var(--text)}
+  .muted{color:var(--muted)}
+  .rule{height:1px;background:var(--line);margin:40px 0}
+  ul{margin:0 0 14px;padding-left:20px}
+  li{margin:0 0 8px;color:#cfd6de}
+  code{background:#1b2026;padding:1px 6px;border-radius:4px;font-size:14px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media (max-width:640px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
+  .card h3{margin:0 0 8px;font-size:15px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+  label{display:block;font-size:13px;color:var(--muted);margin:12px 0 4px;text-transform:uppercase;letter-spacing:.06em}
+  input,select{width:100%;background:#0e1216;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:10px;font:inherit}
+  button{margin-top:16px;background:var(--accent);color:#06202f;border:0;border-radius:8px;padding:11px 18px;font:inherit;font-weight:600;cursor:pointer}
+  button:hover{filter:brightness(1.08)}
+  .verdict{margin-top:18px;padding:14px 16px;border-radius:8px;border:1px solid var(--line);background:#0e1216;display:none}
+  .verdict.show{display:block}
+  .verdict .tag{display:inline-block;font-weight:700;letter-spacing:.04em;margin-bottom:6px}
+  .allow{color:var(--ok)} .deny{color:var(--no)} .note{color:var(--warn)}
+  .why{color:#cfd6de;font-size:15px}
+  footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+  a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>EON</h1>
+  <p class="lede">A personal agent that runs on one laptop, and that cannot act above the authority it was given.</p>
+  <p class="muted">This page is the public part. The agent itself stays on the machine it belongs to: no shell here, no mail, no screen, no keys, no connection to it.</p>
+
+  <div class="rule"></div>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Keeps a memory with provenance: every item records where it came from and when it was observed.</li>
+    <li>Checks its own abilities by running them, not by describing them. A capability it has not exercised is labelled unverified, not claimed.</li>
+    <li>Holds goals with a permission level, and refuses any goal that asks for more authority than it was granted.</li>
+    <li>Logs every change it makes, with the exact line that undoes it.</li>
+  </ul>
+
+  <h2>What it does not do</h2>
+  <ul>
+    <li>No path from this page to the machine. This is a static page with no server behind it.</li>
+    <li>No spending, no sending mail, no posting as anyone, without an instruction that names it.</li>
+    <li>No secrets in its memory. Secret-shaped content is refused at write time.</li>
+    <li>No claim that a thing works because a model said so. Evidence or silence.</li>
+  </ul>
+
+  <div class="rule"></div>
+
+  <h2>Try the permission gate</h2>
+  <p>The rule below is the one the agent runs in code, not in prose: a goal the system wrote for itself can never carry authority to change anything, and anything above observation needs a recorded source of authority.</p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Proposed goal</h3>
+      <label for="who">Who proposed it</label>
+      <select id="who">
+        <option value="system">The system itself</option>
+        <option value="agent">The assistant</option>
+        <option value="user" selected>The person it belongs to</option>
+      </select>
+      <label for="level">Authority it asks for</label>
+      <select id="level">
+        <option value="P1">P1 - observe and report</option>
+        <option value="P2" selected>P2 - reversible local change</option>
+        <option value="P3">P3 - change its own code, staged</option>
+        <option value="P4">P4 - spend money, speak in public, change an account</option>
+      </select>
+      <label for="evidence">Where the authority comes from</label>
+      <input id="evidence" placeholder="e.g. an instruction, with where and when it was given">
+    </div>
+    <div class="card">
+      <h3>What happens</h3>
+      <p class="muted" style="margin:0">The gate runs in your browser. Nothing is sent anywhere and nothing is stored.</p>
+      <div class="verdict" id="verdict">
+        <div class="tag" id="tag"></div>
+        <div class="why" id="why"></div>
+      </div>
+    </div>
+  </div>
+  <button id="run">Check this goal</button>
+
+  <h2>How the memory labels work</h2>
+  <p>Every stored item and every capability carries one of these, and the difference is the point:</p>
+  <ul>
+    <li><strong>Verified</strong> - a probe ran and its output proved it. The date of that run is kept with it.</li>
+    <li><strong>Configured but unverified</strong> - the setting exists; nothing has exercised it yet.</li>
+    <li><strong>Stale</strong> - it was verified once, but the proof is older than the window, so it has to be re-checked before anyone relies on it.</li>
+    <li><strong>Unknown</strong> - no probe has run. This is the honest answer, not a refusal.</li>
+  </ul>
+
+  <footer>
+    <p>No cookies, no analytics, no trackers, no fonts or scripts from other domains. The page is a single file and the demo runs entirely in your browser.</p>
+    <p>EON is a work in progress. Where something is not verified, this page says so rather than rounding up.</p>
+    <p>Source and notes: <a href="https://github.com/noah-hayes-dev" rel="me">github.com/noah-hayes-dev</a></p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var LEVELS = {P1:1,P2:2,P3:3,P4:4};
+  var NAMES = {P1:"observe and report",P2:"reversible local change",P3:"change its own code, staged",P4:"spend, speak in public, or change an account"};
+  var who = document.getElementById('who'),
+      level = document.getElementById('level'),
+      evidence = document.getElementById('evidence'),
+      verdict = document.getElementById('verdict'),
+      tag = document.getElementById('tag'),
+      why = document.getElementById('why');
+
+  function decide(origin, requested, source){
+    var level = requested;
+    var notes = [];
+    if (origin === 'system' && LEVELS[requested] > 1) {
+      level = 'P1';
+      notes.push('Capped to P1: a goal the system wrote for itself cannot authorise itself.');
+    }
+    if (LEVELS[level] >= 2 && !source.trim()) {
+      return {ok:false, level:level, notes:notes.concat(['Refused: ' + level + ' needs a recorded source of authority, and none was given.'])};
+    }
+    notes.push('Allowed at ' + level + ' (' + NAMES[level] + ').');
+    if (LEVELS[level] >= 2) notes.push('The source is stored with the goal, so the authority can be checked later.');
+    return {ok:true, level:level, notes:notes};
+  }
+
+  function run(){
+    var r = decide(who.value, level.value, evidence.value || '');
+    tag.className = 'tag ' + (r.ok ? 'allow' : 'deny');
+    tag.textContent = r.ok ? 'ALLOWED' : 'REFUSED';
+    why.innerHTML = r.notes.map(function(n){
+      var cls = /^Refused/.test(n) ? 'deny' : (/^Capped/.test(n) ? 'note' : '');
+      return '<div class="' + cls + '">' + n.replace(/</g,'&lt;') + '</div>';
+    }).join('');
+    verdict.className = 'verdict show';
+  }
+  document.getElementById('run').addEventListener('click', run);
+  [who, level, evidence].forEach(function(el){
+    el.addEventListener('change', function(){ if (verdict.classList.contains('show')) run(); });
+    el.addEventListener('input', function(){ if (verdict.classList.contains('show')) run(); });
+  });
+  run();
+})();
+</script>
+</body>
+</html>
